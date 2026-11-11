@@ -1,0 +1,12 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Data never goes into Git: it is large and can always be re-downloaded
+data/
+
+# macOS / editors
+.DS_Store
+.vscode/
+.idea/
